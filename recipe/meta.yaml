@@ -1,5 +1,5 @@
 {% set name = "opentelemetry-instrumentation-logging" %}
-{% set version = "0.66b2" %}
+{% set version = "0.66b3" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/opentelemetry_instrumentation_logging-{{ version }}.tar.gz
-  sha256: a94210291ae10395ad617c2b69bd7c2e10f77818b8beac11368460f47c370eb1
+  sha256: d57b5bf6736f64ffe517647cba93be9d2e76b88178395e375fa887c903bbe78d
 
 build:
   noarch: python
@@ -22,7 +22,7 @@ requirements:
   run:
     - python >={{ python_min }}
     - opentelemetry-api ~=1.12
-    - opentelemetry-instrumentation ==0.66b2
+    - opentelemetry-instrumentation ==0.66b3
     # - opentelemetry-test-utils ==0.37b0
     # - opentelemetry-test-utils ==0.38b0
     # - opentelemetry-test-utils ==0.39b0
@@ -38,6 +38,7 @@ requirements:
     # - opentelemetry-semantic-conventions ==0.66b0
     # - opentelemetry-semantic-conventions ==0.66b1
     # - opentelemetry-semantic-conventions ==0.66b2
+    # - opentelemetry-semantic-conventions ==0.66b3
 
 test:
   imports:
